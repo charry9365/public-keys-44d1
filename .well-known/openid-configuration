@@ -1,1 +1,1 @@
-{"issuer": "https://charry9365.github.io/public-keys-44d1", "jwks_uri": "https://charry9365.github.io/public-keys-44d1/.well-known/jwks.json"}
+{"issuer": "https://raw.githubusercontent.com/charry9365/public-keys-44d1/main", "jwks_uri": "https://raw.githubusercontent.com/charry9365/public-keys-44d1/main/.well-known/jwks.json"}
